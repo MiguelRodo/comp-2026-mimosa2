@@ -6,7 +6,7 @@ This repository provides infastructure for the project to assess MIMOSA2.
 
 For more information, please contact:  
 - Miguel J. Rodo:
-  - miguel.rodo@uct.ac.za
+  - miguel.rodo@outlook.com
   - miguel.rodo@outlook.com
 - 
 

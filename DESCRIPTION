@@ -2,8 +2,8 @@ Package: comp2026mimosa2
 Title: Assess MIMOSA2
 Version: 0.0.0.9000
 Authors@R:
-    person("Miguel", "Rodo", email = "miguel.rodo@uct.ac.za",
-           role = c("aut", "cre"))
+    person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
 Description: Infrastructure and analyses for assessing the performance of
     MIMOSA2 using simulated and vaccine-trial data.
 License: GPL-3
